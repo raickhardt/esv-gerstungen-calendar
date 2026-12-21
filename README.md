@@ -10,7 +10,7 @@ Eine GitHub Action ruft den Spielplan täglich ab, erzeugt eine `.ics`-Datei und
 - **Ort:** Spielstätte inkl. Adresse (sofern auf fussball.de hinterlegt)
 - **Beschreibung:** Wettbewerb, Spielkennung, Link „Zum Spiel“
 - **Dauer:** 2 Stunden (inkl. Pause und Nachspielzeit)
-- **Erinnerungen:** 1 Tag vorher und am Spieltag um 9 Uhr (beginnt das Spiel vor 10 Uhr: 3 Stunden vorher)
+- **Hinweise:** 1 Tag vorher und am Spieltag um 9 Uhr (beginnt das Spiel vor 10 Uhr: 3 Stunden vorher)
 - **Absetzungen:** `ABGESAGT: …`; Verlegungen aktualisieren den bestehenden Termin
 - Nur Meisterschafts- (`ME`), Pokal- (`PO`) und Freundschaftsspiele (`FS`) der laufenden Saison; Turniere (`TU`) und Hallenturniere sind ausgeschlossen (`competition_types` in der Konfiguration)
 
@@ -45,6 +45,8 @@ Es gibt zwei Adressen:
 
 Der Kalender erscheint in der Kalender-App unter „Abonniert“. iOS lädt ihn selbst neu, meist alle paar Stunden bis einmal täglich.
 
+**Wichtig für Hinweise:** iOS schaltet bei neuen Abos standardmäßig „Hinweise entfernen“ ein und ignoriert dann die Hinweise aus dem Kalender. Zum Aktivieren: in der Kalender-App unten auf **Kalender**, beim Kalender auf **ⓘ** tippen und **„Hinweise entfernen“ ausschalten**. „Anhänge entfernen“ kann an bleiben.
+
 ### Android
 
 Android hat kein eigenes Kalender-Abo. Der Kalender wird im Google-Konto hinzugefügt und synchronisiert dann auf alle Geräte:
@@ -54,7 +56,7 @@ Android hat kein eigenes Kalender-Abo. Der Kalender wird im Google-Konto hinzuge
 3. Die Kalender-URL (`…/matches.ics`) einfügen und „Kalender hinzufügen“ klicken. Die `https://`-Adresse verwenden, nicht `webcal://`.
 4. In der Google-Kalender-App: Menü → ganz unten den neuen Kalender antippen und sicherstellen, dass er angehakt ist (bei Bedarf Synchronisierung aktivieren).
 
-Google aktualisiert abonnierte Kalender nur etwa alle 12–24 Stunden und übernimmt Erinnerungen aus der Datei in der Regel nicht (es gelten die eigenen Standard-Benachrichtigungen des Kalenders). Als Alternative gibt es die kostenlose App **ICSx⁵** (Abo per URL, einstellbare Synchronisierung).
+Google aktualisiert abonnierte Kalender nur etwa alle 12–24 Stunden und übernimmt Hinweise aus der Datei in der Regel nicht (es gelten die eigenen Standard-Benachrichtigungen des Kalenders). Als Alternative gibt es die kostenlose App **ICSx⁵** (Abo per URL, einstellbare Synchronisierung).
 
 ### Computer
 
@@ -63,7 +65,7 @@ Google aktualisiert abonnierte Kalender nur etwa alle 12–24 Stunden und übern
 
 ## Anpassen
 
-Alles in [config.json](config.json): Team-ID, Kalendername, Dateiname, Spieldauer, Erinnerungen.
+Alles in [config.json](config.json): Team-ID, Kalendername, Dateiname, Spieldauer, Hinweise.
 Die Team-ID steht in der fussball.de-URL der Mannschaft (`…/team-id/<ID>`).
 
 ## Entwicklung
