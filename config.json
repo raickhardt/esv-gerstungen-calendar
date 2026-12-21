@@ -1,0 +1,13 @@
+{
+  "team_id": "02TBL6A31S000000VS5489BRVTHNGU03",
+  "calendar_name": "ESV Gerstungen – 1. Männer",
+  "output_file": "matches.ics",
+  "match_duration_minutes": 120,
+  "competition_types": ["ME", "PO", "FS"],
+  "reminders": {
+    "minutes_before": [1440],
+    "event_day_at": "09:00",
+    "event_day_fallback_minutes_before": 180
+  },
+  "refresh_hours": 24
+}
