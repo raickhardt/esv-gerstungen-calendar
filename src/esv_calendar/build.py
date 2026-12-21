@@ -24,6 +24,7 @@ def main() -> int:
         name=config["calendar_name"],
         duration_minutes=config["match_duration_minutes"],
         reminders=config["reminders"],
+        color=config.get("calendar_color"),
         refresh_hours=config["refresh_hours"],
     )
     out_dir.mkdir(parents=True, exist_ok=True)

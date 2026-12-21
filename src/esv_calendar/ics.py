@@ -121,7 +121,8 @@ def build_event(match: Match, duration: timedelta, reminders: dict, stamp: str) 
 
 
 def build_calendar(matches: Iterable[Match], name: str, duration_minutes: int,
-                   reminders: dict, refresh_hours: int, now: datetime = None) -> str:
+                   reminders: dict, refresh_hours: int, now: datetime = None,
+                   color: str = None) -> str:
     now = now or datetime.now(timezone.utc)
     stamp = now.strftime("%Y%m%dT%H%M%SZ")
     duration = timedelta(minutes=duration_minutes)
@@ -137,6 +138,9 @@ def build_calendar(matches: Iterable[Match], name: str, duration_minutes: int,
         f"X-PUBLISHED-TTL:PT{refresh_hours}H",
         *VTIMEZONE_BERLIN,
     ]
+    if color:
+        # Apple- und Outlook-Variante der Kalenderfarbe; Clients nutzen sie als Vorschlag beim Abonnieren.
+        lines[6:6] = [f"X-APPLE-CALENDAR-COLOR:{color}", f"X-WR-CALCOLOR:{color}"]
     for match in matches:
         lines += build_event(match, duration, reminders, stamp)
     lines.append("END:VCALENDAR")

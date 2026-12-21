@@ -69,6 +69,11 @@ class IcsTest(unittest.TestCase):
     def test_event_day_reminder_falls_back_for_early_kickoff(self):
         self.assertEqual(reminder_offsets(datetime(2027, 2, 14, 9, 30), REMINDERS), [1440, 180])
 
+    def test_calendar_color(self):
+        ics = build_calendar([], "Test", 120, REMINDERS, 24, color="#FF3B30")
+        self.assertIn("X-APPLE-CALENDAR-COLOR:#FF3B30", ics)
+        self.assertNotIn("X-APPLE-CALENDAR-COLOR", build_calendar([], "Test", 120, REMINDERS, 24))
+
     def test_fold_keeps_utf8_intact(self):
         folded = fold("SUMMARY:" + "ü" * 60)
         self.assertEqual(folded.replace("\r\n ", ""), "SUMMARY:" + "ü" * 60)

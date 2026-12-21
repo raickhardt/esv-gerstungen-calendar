@@ -1,0 +1,13 @@
+# Dependencies and lock files
+node_modules/
+package-lock.json
+
+# Generated output (built by the workflow)
+site/
+
+# Saved fussball.de response used by the tests; must stay byte-for-byte
+tests/fixtures/
+
+# Python artifacts
+__pycache__/
+.venv/

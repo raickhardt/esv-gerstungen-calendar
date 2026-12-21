@@ -1,29 +1,56 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ESV Gerstungen – Spielplan als Kalenderabo</title>
-  <style>
-    body { font-family: -apple-system, system-ui, sans-serif; max-width: 34rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
-    a.button { display: inline-block; padding: .7rem 1.2rem; background: #0a7a2f; color: #fff; border-radius: .5rem; text-decoration: none; font-weight: 600; }
-    code { word-break: break-all; background: #eee; padding: .1rem .3rem; border-radius: .25rem; }
-  </style>
-</head>
-<body>
-  <h1>ESV Gerstungen – 1. Männer</h1>
-  <p>Alle Spiele der 1. Männermannschaft als Kalenderabo. Der Kalender aktualisiert sich automatisch.</p>
-  <p><a class="button" id="webcal" href="#">Kalender abonnieren</a></p>
-  <h2>Manuell abonnieren</h2>
-  <p>URL: <code id="url"></code></p>
-  <ul>
-    <li><strong>iPhone:</strong> Einstellungen → Kalender → Accounts → Account hinzufügen → Andere → Kalenderabo hinzufügen.</li>
-    <li><strong>Android:</strong> In Google Kalender im Browser („Weitere Kalender“ → „Per URL“) hinzufügen.</li>
-  </ul>
-  <script>
-    var url = new URL("{{ICS_FILE}}", location.href).href;
-    document.getElementById("url").textContent = url;
-    document.getElementById("webcal").href = url.replace(/^https?:/, "webcal:");
-  </script>
-</body>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>ESV Gerstungen – Spielplan als Kalenderabo</title>
+        <style>
+            body {
+                font-family: -apple-system, system-ui, sans-serif;
+                max-width: 34rem;
+                margin: 2rem auto;
+                padding: 0 1rem;
+                line-height: 1.5;
+            }
+            a.button {
+                display: inline-block;
+                padding: 0.7rem 1.2rem;
+                background: #0a7a2f;
+                color: #fff;
+                border-radius: 0.5rem;
+                text-decoration: none;
+                font-weight: 600;
+            }
+            code {
+                word-break: break-all;
+                background: #eee;
+                padding: 0.1rem 0.3rem;
+                border-radius: 0.25rem;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>ESV Gerstungen – 1. Herren</h1>
+        <p>
+            Alle Spiele der 1. Herren als Kalenderabo. Der Kalender aktualisiert sich automatisch.
+        </p>
+        <p><a class="button" id="webcal" href="#">Kalender abonnieren</a></p>
+        <h2>Manuell abonnieren</h2>
+        <p>URL: <code id="url"></code></p>
+        <ul>
+            <li>
+                <strong>iPhone:</strong> Einstellungen → Kalender → Accounts → Account hinzufügen →
+                Andere → Kalenderabo hinzufügen.
+            </li>
+            <li>
+                <strong>Android:</strong> In Google Kalender im Browser („Weitere Kalender“ → „Per
+                URL“) hinzufügen.
+            </li>
+        </ul>
+        <script>
+            var url = new URL('{{ICS_FILE}}', location.href).href
+            document.getElementById('url').textContent = url
+            document.getElementById('webcal').href = url.replace(/^https?:/, 'webcal:')
+        </script>
+    </body>
 </html>

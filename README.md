@@ -1,6 +1,6 @@
 # ESV Gerstungen – Kalenderabo
 
-Spielplan der 1. Männermannschaft des ESV Gerstungen als Kalenderabo (iPhone, Android, Outlook …).
+Spielplan der 1. Herren des ESV Gerstungen als Kalenderabo (iPhone, Android, Outlook …).
 Die Daten stammen von [fussball.de](https://www.fussball.de) (dort als „SG SV Grün-Weiß Gospenroda II“ geführt).
 Eine GitHub Action ruft den Spielplan täglich ab, erzeugt eine `.ics`-Datei und veröffentlicht sie über GitHub Pages.
 
@@ -25,18 +25,20 @@ Eine GitHub Action ruft den Spielplan täglich ab, erzeugt eine `.ics`-Datei und
 
 Es gibt zwei Adressen (`<GITHUB-USER>` durch den GitHub-Namen ersetzen):
 
-| Adresse | Wofür |
-| --- | --- |
-| `https://<GITHUB-USER>.github.io/esv-gerstungen-calendar/` | Webseite mit Abo-Button, im Browser öffnen |
+| Adresse                                                               | Wofür                                             |
+| --------------------------------------------------------------------- | ------------------------------------------------- |
+| `https://<GITHUB-USER>.github.io/esv-gerstungen-calendar/`            | Webseite mit Abo-Button, im Browser öffnen        |
 | `https://<GITHUB-USER>.github.io/esv-gerstungen-calendar/matches.ics` | Kalender-URL, in Kalender-Einstellungen eintragen |
 
 ### iPhone / iPad (iOS)
 
 **Variante A – per Button (am einfachsten):**
+
 1. Die Webseite-Adresse in Safari öffnen.
 2. „Kalender abonnieren“ tippen und mit „Abonnieren“ bestätigen.
 
 **Variante B – manuell:**
+
 1. **Einstellungen → Kalender → Accounts → Account hinzufügen → Andere → Kalenderabo hinzufügen**
    (ab iOS 18: **Einstellungen → Apps → Kalender → Kalenderaccounts → Account hinzufügen → Andere**).
 2. Die Kalender-URL (`…/matches.ics`) eintragen, „Weiter“ und „Sichern“ tippen.
@@ -46,6 +48,7 @@ Der Kalender erscheint in der Kalender-App unter „Abonniert“. iOS lädt ihn 
 ### Android
 
 Android hat kein eigenes Kalender-Abo. Der Kalender wird im Google-Konto hinzugefügt und synchronisiert dann auf alle Geräte:
+
 1. Am Computer (oder am Handy im Browser mit „Desktop-Version“) [calendar.google.com](https://calendar.google.com) öffnen, mit demselben Google-Konto wie am Handy.
 2. Links bei „Weitere Kalender“ auf **+** → **Per URL**.
 3. Die Kalender-URL (`…/matches.ics`) einfügen und „Kalender hinzufügen“ klicken. Die `https://`-Adresse verwenden, nicht `webcal://`.
