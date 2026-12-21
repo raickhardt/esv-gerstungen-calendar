@@ -8,7 +8,7 @@ Eine GitHub Action ruft den Spielplan täglich ab, erzeugt eine `.ics`-Datei und
 
 - **Titel:** `Heim : Gast` – genau wie auf fussball.de
 - **Ort:** Spielstätte inkl. Adresse (sofern auf fussball.de hinterlegt)
-- **Beschreibung:** Wettbewerb, Spielkennung, Link „Zum Spiel“
+- **Beschreibung:** Wettbewerb und Link „Zum Spiel“
 - **Dauer:** 2 Stunden (inkl. Pause und Nachspielzeit)
 - **Hinweise:** 1 Tag vorher und am Spieltag um 9 Uhr (beginnt das Spiel vor 10 Uhr: 3 Stunden vorher)
 - **Absetzungen:** `ABGESAGT: …`; Verlegungen aktualisieren den bestehenden Termin

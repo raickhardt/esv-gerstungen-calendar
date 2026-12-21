@@ -100,8 +100,6 @@ def build_event(match: Match, duration: timedelta, reminders: dict, stamp: str) 
         lines.append(f"LOCATION:{escape(match.venue)}")
 
     description = [match.competition]
-    if match.match_ref:
-        description.append(match.match_ref)
     if match.status:
         description.append(f"Status: {match.status}")
     if match.other_date:
@@ -110,7 +108,6 @@ def build_event(match: Match, duration: timedelta, reminders: dict, stamp: str) 
         description.append("Uhrzeit noch offen")
     if match.url:
         description.append(f"Zum Spiel: {match.url}")
-        lines.append(f"URL:{match.url}")
     lines.append(f"DESCRIPTION:{escape(chr(10).join(p for p in description if p))}")
     lines.append(f"STATUS:{'CANCELLED' if match.cancelled else 'CONFIRMED'}")
     if match.time_known and not match.cancelled:

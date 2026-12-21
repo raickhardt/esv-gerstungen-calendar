@@ -69,6 +69,13 @@ class IcsTest(unittest.TestCase):
     def test_event_day_reminder_falls_back_for_early_kickoff(self):
         self.assertEqual(reminder_offsets(datetime(2027, 2, 14, 9, 30), REMINDERS), [1440, 180])
 
+    def test_description_has_no_match_ref_and_single_link(self):
+        matches = dedupe(parse_matches(json.loads(FIXTURE.read_text(encoding="utf-8"))["html"]))
+        ics = build_calendar(matches, "Test", 120, REMINDERS, 24).replace("\r\n ", "")
+        self.assertNotIn("ME | ", ics)
+        self.assertNotIn("\r\nURL:", ics)
+        self.assertEqual(ics.count("https://www.fussball.de/spiel/"), 36)
+
     def test_calendar_color(self):
         ics = build_calendar([], "Test", 120, REMINDERS, 24, color="#FF3B30")
         self.assertIn("X-APPLE-CALENDAR-COLOR:#FF3B30", ics)
