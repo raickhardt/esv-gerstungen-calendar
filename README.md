@@ -19,16 +19,16 @@ Eine GitHub Action ruft den Spielplan täglich ab, erzeugt eine `.ics`-Datei und
 1. Repo auf GitHub anlegen (**öffentlich**, sonst ist GitHub Pages im Gratis-Tarif nicht verfügbar) und diesen Ordner pushen (Branch `main`).
 2. **Settings → Pages → Build and deployment → Source: „GitHub Actions“** wählen.
 3. **Actions → „Kalender aktualisieren“ → Run workflow** (oder einfach pushen). Nach ca. 1 Minute ist die Seite online.
-4. Abo-URL: `https://<GITHUB-USER>.github.io/esv-gerstungen-calendar/matches.ics`
+4. Abo-URL: `https://raickhardt.github.io/esv-gerstungen-calendar/matches.ics`
 
 ## Abonnieren
 
-Es gibt zwei Adressen (`<GITHUB-USER>` durch den GitHub-Namen ersetzen):
+Es gibt zwei Adressen:
 
-| Adresse                                                               | Wofür                                             |
-| --------------------------------------------------------------------- | ------------------------------------------------- |
-| `https://<GITHUB-USER>.github.io/esv-gerstungen-calendar/`            | Webseite mit Abo-Button, im Browser öffnen        |
-| `https://<GITHUB-USER>.github.io/esv-gerstungen-calendar/matches.ics` | Kalender-URL, in Kalender-Einstellungen eintragen |
+| Adresse                                                            | Wofür                                             |
+| ------------------------------------------------------------------ | ------------------------------------------------- |
+| `https://raickhardt.github.io/esv-gerstungen-calendar/`            | Webseite mit Abo-Button, im Browser öffnen        |
+| `https://raickhardt.github.io/esv-gerstungen-calendar/matches.ics` | Kalender-URL, in Kalender-Einstellungen eintragen |
 
 ### iPhone / iPad (iOS)
 
